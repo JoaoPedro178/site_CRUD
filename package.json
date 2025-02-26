@@ -1,0 +1,19 @@
+{
+  "name": "site_crud",
+  "version": "1.0.0",
+  "description": "Site básico para praticar CRUD",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoaoPedro178/site_CRUD.git"
+  },
+  "author": "Joao Pedro",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JoaoPedro178/site_CRUD/issues"
+  },
+  "homepage": "https://github.com/JoaoPedro178/site_CRUD#readme"
+}
